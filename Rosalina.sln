@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rosalina", "Rosalina\Rosalina.csproj", "{05B85649-A98F-480A-9F48-4DF62AA66553}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05B85649-A98F-480A-9F48-4DF62AA66553}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05B85649-A98F-480A-9F48-4DF62AA66553}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05B85649-A98F-480A-9F48-4DF62AA66553}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05B85649-A98F-480A-9F48-4DF62AA66553}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {314E6192-3722-4CFF-A653-E096B268385D}
+	EndGlobalSection
+EndGlobal
